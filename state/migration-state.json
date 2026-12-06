@@ -8186,13 +8186,16 @@
     },
     "anssi-data-cyber": {
       "name": "anssi-data-cyber",
-      "status": "pending",
-      "attemptCount": 0,
+      "status": "completed",
+      "githubPushedAt": "2026-12-03T11:01:01Z",
+      "attemptCount": 1,
       "phases": {
-        "apiMigration": false,
-        "branchSync": false
+        "apiMigration": true,
+        "branchSync": true
       },
-      "githubPushedAt": "2026-12-03T11:01:01Z"
+      "lastAttempt": "2026-12-06T08:35:02.447Z",
+      "completedAt": "2026-12-06T08:35:06.421Z",
+      "lastSyncedAt": "2026-12-06T08:35:06.421Z"
     }
   }
 }
